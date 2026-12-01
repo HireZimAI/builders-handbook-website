@@ -5,6 +5,13 @@
 // the RSS window, so older episodes stay listed.
 window.BH_EPISODES = [
   {
+    "id": "vNoKK0uW8kE",
+    "title": "Your Team Needs Ownership Of AI",
+    "published": "2026-11-30T14:00:07+00:00",
+    "duration": null,
+    "kind": "Episode"
+  },
+  {
     "id": "ADtkQ7OxSz4",
     "title": "AI Tools Don't Make You A Business",
     "published": "2026-11-27T14:00:32+00:00",
