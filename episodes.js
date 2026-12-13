@@ -5,6 +5,13 @@
 // the RSS window, so older episodes stay listed.
 window.BH_EPISODES = [
   {
+    "id": "YcjRR4YINFo",
+    "title": "Build Trust Before You Write The Code",
+    "published": "2026-12-11T14:00:14+00:00",
+    "duration": null,
+    "kind": "Episode"
+  },
+  {
     "id": "XATtxRb1Mds",
     "title": "I Respect Companies That Use AI",
     "published": "2026-12-08T19:54:13+00:00",
