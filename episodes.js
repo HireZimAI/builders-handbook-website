@@ -5,6 +5,13 @@
 // the RSS window, so older episodes stay listed.
 window.BH_EPISODES = [
   {
+    "id": "TjamlL6q6Ps",
+    "title": "Motivate People With AI Benefits, Not Fear",
+    "published": "2026-12-18T14:00:39+00:00",
+    "duration": null,
+    "kind": "Episode"
+  },
+  {
     "id": "u19V_uFBzOo",
     "title": "Enable The Person Least Likely To Use AI",
     "published": "2026-12-15T14:00:25+00:00",
